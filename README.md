@@ -4,7 +4,7 @@ Threat Intelligence repository focused on phishing analysis, malware investigati
 
 ---
 
-> 📺 **Channel YouTube:** [Very Research — @veryresearch](https://www.youtube.com/@veryresearch) · 💻 **GitHub:** [veryacademy057-del](https://github.com/veryacademy057-del)
+> 📺 **Channel YouTube:** [Very Research — @veryresearch](https://www.youtube.com/@veryresearch) · 💻 **GitHub:** [veryvea](https://github.com/veryvea)
 
 ## 📖 Tentang
 
@@ -40,7 +40,7 @@ threat-intelligence/
 ## 🔗 Tautan
 
 - ▶️ YouTube: https://www.youtube.com/@veryresearch
-- 💻 GitHub: https://github.com/veryacademy057-del
+- 💻 GitHub: https://github.com/veryvea
 
 ## 📝 Lisensi
 
